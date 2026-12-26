@@ -425,11 +425,11 @@ a:focus-visible {
   font-size: 1.125rem;
 }
 
-.policy p + p, .policy-section > p, .policy-section ul {
+.policy p + p, .policy-section > p, .policy-section :is(ul, ol) {
   margin-top: 0.75rem;
 }
 
-.policy-section ul {
+.policy-section :is(ul, ol) {
   margin-bottom: 0;
   padding-inline-start: 1.25rem;
 }
