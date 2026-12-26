@@ -30,5 +30,3 @@ python3 -m http.server 5173 --bind 127.0.0.1
 ## Deploy
 
 Publish `index.html`, `styles.css`, `assets/`, and `privacy-policy/` to the root of a static site host. Keep the directory structure intact, as the privacy policy uses links relative to the site root.
-
-Before publishing, fill in the privacy policy’s developer name, support email, website URL, account deletion page URL, and governing jurisdiction.
