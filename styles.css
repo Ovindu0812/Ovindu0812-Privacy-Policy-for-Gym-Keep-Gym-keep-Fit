@@ -408,50 +408,6 @@ a:focus-visible {
   color: var(--violet);
 }
 
-.deletion-request {
-  display: grid;
-  gap: 0.75rem;
-  margin-top: 1.25rem;
-  padding: clamp(1.125rem, 3vw, 1.5rem);
-  border: 1px solid rgb(93 75 226 / 0.16);
-  border-radius: 1rem;
-  background: var(--lavender);
-}
-
-.deletion-request p {
-  margin: 0;
-}
-
-.deletion-email-link {
-  display: inline-flex;
-  width: fit-content;
-  min-height: 2.875rem;
-  align-items: center;
-  justify-content: center;
-  padding: 0.625rem 1rem;
-  border: 1px solid var(--deep-violet);
-  border-radius: 0.75rem;
-  background: var(--deep-violet);
-  color: white;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.deletion-email-link:hover {
-  border-color: #3425A7;
-  background: #3425A7;
-  color: white;
-}
-
-.deletion-email-link:focus-visible {
-  outline-color: var(--deep-violet);
-}
-
-.deletion-note {
-  padding-left: 1rem;
-  border-left: 0.2rem solid var(--violet);
-}
-
 .policy-page {
   max-width: 48rem;
 }
